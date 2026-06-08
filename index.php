@@ -1,0 +1,49 @@
+<?php
+/**	op-module-inquiry:/index.php
+ *
+ * @created    2024-04-28
+ * @version    1.0
+ * @package    op-module-inquiry
+ * @copyright  Tomoaki Nagahara
+ */
+
+/**	Declare strict type
+ *
+ */
+declare(strict_types=1);
+
+/**	Namespace
+ *
+ */
+namespace OP;
+
+//	...
+D( OP()->Env()->isAdmin() );
+
+//	...
+OP()->Unit('WebPack')->Auto('inquiry.css');
+
+//	...
+OP()->Form()->Config('inquiry.form.php');
+
+//	...
+$send = OP()->Form()->GetValue('send');
+if(!OP()->Form()->isValidate() ){
+	$send = '';
+}
+
+//	...
+switch( $send ){
+	//	...
+	case 'submit':
+		OP()->Template('submit.php');
+		break;
+
+	//	...
+	case 'confirm':
+		OP()->Template('confirm.phtml');
+		break;
+
+	default:
+		OP()->Template('form.phtml');
+}
