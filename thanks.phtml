@@ -1,0 +1,37 @@
+<?php
+/**	op-module-inquiry:/thanks.phtml
+ *
+ * @created    2024-05-01
+ * @version    1.0
+ * @package    op-module-inquiry
+ * @copyright  Tomoaki Nagahara
+ */
+
+/**	Declare strict type
+ *
+ */
+declare(strict_types=1);
+
+/**	Namespace
+ *
+ */
+namespace OP;
+
+?>
+<h1>Inquiry - Finished</h1>
+<p>
+	Thank you for your inquiry.
+
+</p>
+<!--
+<?php OP()->Form()->Start() ?>
+	<table>
+	<?php foreach(['name','mail','text'] as $key): ?>
+		<tr>
+			<th><?= OP()->Form()->Label($key) ?></th>
+			<td><?= OP()->Form()->Value($key) ?></td>
+		</tr>
+	<?php endforeach; ?>
+	</table>
+<?php OP()->Form()->Finish() ?>
+-->
