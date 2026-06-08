@@ -1,0 +1,40 @@
+
+/**	op-module-inquiry:/inquiry.css
+ *
+ * @created    2024-05-01
+ * @version    1.0
+ * @package    op-module-inquiry
+ * @copyright  Tomoaki Nagahara
+ */
+
+table, tr, th, td {
+	_border: 1px solid black;
+}
+
+th {
+	_border: 1px solid black;
+}
+
+td {
+	_border: 1px solid black;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+	width:    50vw;
+	padding: 0.1em 0.2em;
+}
+
+input[type="button"],
+button {
+	width:    10em;
+}
+
+textarea {
+	height: 10em;
+}
+
+.error{
+	color: orangered;
+}
