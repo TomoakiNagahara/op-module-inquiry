@@ -1,0 +1,36 @@
+<?php
+/**	op-module-inquiry:/form.phtml
+ *
+ * @created    2024-04-24
+ * @version    1.0
+ * @package    op-module-inquiry
+ * @copyright  Tomoaki Nagahara
+ */
+
+/**	Declare strict
+ *
+ */
+declare(strict_types=1);
+
+/**	namespace
+ *
+ */
+namespace OP;
+
+?>
+<h1>Inquiry - Form</h1>
+<?php OP()->Form()->Start() ?>
+	<table>
+	<?php foreach(['name','mail','text','send'] as $key): ?>
+		<tr>
+			<th><?= OP()->Form()->Label($key) ?></th>
+			<td>
+				<?= OP()->Form()->Input($key) ?>
+				<div class="error">
+				<?= OP()->Form()->Error($key) ?>
+				</div>
+			</td>
+		</tr>
+	<?php endforeach; ?>
+	</table>
+<?php OP()->Form()->Finish() ?>
