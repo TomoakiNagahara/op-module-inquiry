@@ -1,0 +1,40 @@
+<?php
+/**	op-module-inquiry:/confirm.phtml
+ *
+ * @created    2024-04-24
+ * @version    1.0
+ * @package    op-module-inquiry
+ * @copyright  Tomoaki Nagahara
+ */
+
+/**	Declare strict
+ *
+ */
+declare(strict_types=1);
+
+/**	namespace
+ *
+ */
+namespace OP;
+
+?>
+<h1>Inquiry - Confirm</h1>
+<?php OP()->Form()->Start() ?>
+	<table>
+	<?php foreach(['name','mail','text'] as $key): ?>
+		<tr>
+			<th><?= OP()->Form()->Label($key) ?></th>
+			<td>
+				<?= OP()->Form()->Value($key) ?>
+			</td>
+		</tr>
+	<?php endforeach; ?>
+		<tr>
+			<th></th>
+			<td>
+				<button name="send" value="back"  > Back   </button>
+				<button name="send" value="submit"> Submit </button>
+			</td>
+		</tr>
+	</table>
+<?php OP()->Form()->Finish() ?>
