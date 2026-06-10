@@ -18,7 +18,8 @@ declare(strict_types=1);
 namespace OP;
 
 //	...
-$values = OP()->Form()->Values();
+$values = OP()->Unit()->Form()->Values();
+
 //	...
 $name = $values['name'];
 $mail = $values['mail'];
@@ -45,4 +46,4 @@ $email->Send();
 OP()->Template('thanks.phtml');
 
 //	...
-OP()->Form()->Clear();
+OP()->Unit()->Form()->Clear();
