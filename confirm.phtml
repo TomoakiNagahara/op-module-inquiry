@@ -19,13 +19,13 @@ namespace OP;
 
 ?>
 <h1>Inquiry - Confirm</h1>
-<?php OP()->Form()->Start() ?>
+<?php OP()->Unit()->Form()->Start() ?>
 	<table>
 	<?php foreach(['name','mail','text'] as $key): ?>
 		<tr>
-			<th><?= OP()->Form()->Label($key) ?></th>
+			<th><?= OP()->Unit()->Form()->Label($key) ?></th>
 			<td>
-				<?= OP()->Form()->Value($key) ?>
+				<?= OP()->Unit()->Form()->Value($key) ?>
 			</td>
 		</tr>
 	<?php endforeach; ?>
@@ -37,4 +37,4 @@ namespace OP;
 			</td>
 		</tr>
 	</table>
-<?php OP()->Form()->Finish() ?>
+<?php OP()->Unit()->Form()->Finish() ?>
