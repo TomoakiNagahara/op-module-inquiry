@@ -18,6 +18,12 @@ declare(strict_types=1);
 namespace OP;
 
 //	...
+if(!file_exists( OP()->Path('asset:/config/inquiry.php') ) ){
+	OP()->Template('index.phtml');
+	return;
+}
+
+//	...
 D( OP()->Env()->isAdmin() );
 
 //	...
