@@ -31,12 +31,14 @@ $Content .= "mail: {$mail}\n";
 $Content .= "text: {$text}\n";
 
 //	...
-$from = EMail::GetLocalAddress();
-$to   = OP()->Env()->isLocalhost() ? $from: 'info@onepiece-framework.com';
+$config = OP()->Config('inquiry');
+$from   = $config['from'];
+$to     = $config['to'];
 
 //	...
 $email = new EMail();
 $email->From($from);
+$email->ReplyTo($mail, $name);
 $email->To($to);
 $email->Subject('Domain Auction');
 $email->Content($Content, 'text/plain');
