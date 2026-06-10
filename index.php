@@ -21,14 +21,14 @@ namespace OP;
 D( OP()->Env()->isAdmin() );
 
 //	...
-OP()->Unit('WebPack')->Auto('inquiry.css');
+OP()->Unit()->WebPack('inquiry.css');
 
 //	...
-OP()->Form()->Config('inquiry.form.php');
+OP()->Unit()->Form()->Config('inquiry.form.php');
 
 //	...
-$send = OP()->Form()->GetValue('send');
-if(!OP()->Form()->isValidate() ){
+$send = OP()->Unit()->Form()->GetValue('send');
+if(!OP()->Unit()->Form()->isValidate() ){
 	$send = '';
 }
 
