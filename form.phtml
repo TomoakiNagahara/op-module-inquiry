@@ -19,18 +19,18 @@ namespace OP;
 
 ?>
 <h1>Inquiry - Form</h1>
-<?php OP()->Form()->Start() ?>
+<?php OP()->Unit()->Form()->Start() ?>
 	<table>
 	<?php foreach(['name','mail','text','send'] as $key): ?>
 		<tr>
-			<th><?= OP()->Form()->Label($key) ?></th>
+			<th><?= OP()->Unit()->Form()->Label($key) ?></th>
 			<td>
-				<?= OP()->Form()->Input($key) ?>
+				<?= OP()->Unit()->Form()->Input($key) ?>
 				<div class="error">
-				<?= OP()->Form()->Error($key) ?>
+				<?= OP()->Unit()->Form()->Error($key) ?>
 				</div>
 			</td>
 		</tr>
 	<?php endforeach; ?>
 	</table>
-<?php OP()->Form()->Finish() ?>
+<?php OP()->Unit()->Form()->Finish() ?>
